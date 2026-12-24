@@ -5,7 +5,7 @@
   "name": "Stacking Beacons",
   "description": "Los efectos de varios beacons se acumulan.",
   "environment": "*",
-  "entrypoints": { "main": ["com.example.stackbeacons.StackBeacons"] },
+  "entrypoints": { "main": ["com.example.stackbeacons.StackBeacons", "com.example.stackbeacons.ChestFinder"] },
   "mixins": ["stackbeacons.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.0",
