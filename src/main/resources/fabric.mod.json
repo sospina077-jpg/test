@@ -5,7 +5,10 @@
   "name": "Stacking Beacons",
   "description": "Los efectos de varios beacons se acumulan.",
   "environment": "*",
-  "entrypoints": { "main": ["com.example.stackbeacons.StackBeacons", "com.example.stackbeacons.ChestFinder", "com.example.stackbeacons.Magnetism"] },
+  "entrypoints": {
+    "main": ["com.example.stackbeacons.StackBeacons", "com.example.stackbeacons.ChestFinder", "com.example.stackbeacons.Magnetism"],
+    "client": ["com.example.stackbeacons.MagnetismButton"]
+  },
   "mixins": ["stackbeacons.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.0",
